@@ -1,0 +1,18 @@
+{
+  "eventos": [
+    { "id": 1, "titulo": "Conferencia de Inteligencia Artificial", "tipo": "Conferencia", "fecha": "2027-03-15", "hora": "10:00", "lugar": "Auditorio Principal", "cupo": 120, "ponente": "Dra. Carmen Salazar", "descripcion": "Panorama actual de la IA generativa y sus aplicaciones en la educación superior." },
+    { "id": 2, "titulo": "Taller de React desde cero", "tipo": "Taller", "fecha": "2027-03-22", "hora": "15:00", "lugar": "Laboratorio de Cómputo 3", "cupo": 30, "ponente": "Ing. Luis Quispe", "descripcion": "Componentes, hooks y consumo de APIs REST en un taller práctico." },
+    { "id": 3, "titulo": "Seminario de Investigación Científica", "tipo": "Seminario", "fecha": "2027-04-05", "hora": "09:00", "lugar": "Sala de Conferencias B", "cupo": 60, "ponente": "Mg. Rosa Mamani", "descripcion": "Metodología para redactar y publicar artículos científicos." },
+    { "id": 4, "titulo": "Taller de Pruebas de Software", "tipo": "Taller", "fecha": "2027-04-12", "hora": "16:00", "lugar": "Laboratorio de Cómputo 1", "cupo": 25, "ponente": "Ing. Diego Paredes", "descripcion": "Pruebas unitarias, de integración y end-to-end con Jest y Cypress." }
+  ],
+  "participantes": [
+    { "id": 1, "nombre": "Ana Torres Rojas", "email": "ana.torres@universidad.edu.pe", "tipo": "Estudiante", "facultad": "Ingeniería de Sistemas" },
+    { "id": 2, "nombre": "Carlos Medina Vega", "email": "carlos.medina@universidad.edu.pe", "tipo": "Docente", "facultad": "Ingeniería de Sistemas" },
+    { "id": 3, "nombre": "Lucía Flores Huamán", "email": "lucia.flores@universidad.edu.pe", "tipo": "Estudiante", "facultad": "Administración" }
+  ],
+  "inscripciones": [
+    { "eventoId": 1, "participanteId": 1, "fecha": "2027-02-01T14:00:00.000Z" },
+    { "eventoId": 2, "participanteId": 1, "fecha": "2027-02-02T09:30:00.000Z" },
+    { "eventoId": 2, "participanteId": 3, "fecha": "2027-02-03T11:15:00.000Z" }
+  ]
+}
